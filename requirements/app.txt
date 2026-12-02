@@ -1,0 +1,3 @@
+# Current RAG runtime plus local PDF ingestion dependencies.
+-r runtime.lock
+-r ingestion.txt
